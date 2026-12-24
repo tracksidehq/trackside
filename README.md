@@ -76,4 +76,4 @@ The demo is for Macs with Apple silicon. Get it at **[tracksidehq.dev](https://t
 
 ## What this repository is
 
-Trackside is not open source. This repository holds the demo builds and this page; the source code is not published here, and no license to it is granted.
+Trackside is not open source. This repository holds the release notes and this page. The demo comes from tracksidehq.dev; the source code is not published here, and no license to it is granted.
